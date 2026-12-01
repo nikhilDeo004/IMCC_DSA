@@ -5,20 +5,16 @@ class Node:
         self.left = None
         self.right = None
 
-
 class BST:
     def __init__(self):
         self.root = None
 
     def insert(self, data):
         new_node = Node(data)
-
         if self.root is None:
             self.root = new_node
             return
-
         temp = self.root
-
         while temp:
             if data < temp.data:
                 if temp.left is None:
@@ -35,7 +31,6 @@ class BST:
 
     def search(self, data):
         temp = self.root
-
         while temp:
             if data == temp.data:
                 print(data, "is present in tree")
@@ -44,14 +39,12 @@ class BST:
                 temp = temp.left
             else:
                 temp = temp.right
-
         print(data, "is not present in tree")
 
     def minimum(self):
         temp = self.root
         if temp is None:
             return
-
         while temp.left:
             temp = temp.left
         print(temp.data)
@@ -60,7 +53,6 @@ class BST:
         temp = self.root
         if temp is None:
             return
-
         while temp.right:
             temp = temp.right
         print(temp.data)

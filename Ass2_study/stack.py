@@ -38,17 +38,12 @@ class Stack:
     def get_size(self):
         return self.size
 
-    def show(self):                      # prints from top to bottom
-        if self.is_empty():
-            return "(empty)"
-        text = ""
+    def show(self):
         cur = self.top
         while cur:
-            text += str(cur.val)
-            if cur.right:
-                text += " -> "
+            print(cur.val, end=" -> ")
             cur = cur.right
-        return text
+        print("None")
 
 
 # ---------- Part 3: Demo ----------
