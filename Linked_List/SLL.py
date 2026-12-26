@@ -11,7 +11,6 @@ class linkedlist:
     def append (self, new_node):
         if (self.head == None):
             self.head = new_node
-
         else:
             temp=self.head
             while (temp.next!= None):
