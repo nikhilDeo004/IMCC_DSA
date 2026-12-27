@@ -17,32 +17,25 @@ class LinkedList:
     # 2. Insert at the end
     def insert_at_end(self, data):
         new_node = Node(data)
-
         if self.head is None:
             self.head = new_node
             return
-
         temp = self.head
-
         while temp.next is not None:
             temp = temp.next
-
         temp.next = new_node
 
     # 3. Display the linked list
     def display(self):
         temp = self.head
-
         while temp is not None:
             print(temp.data, end=" -> ")
             temp = temp.next
-
         print("None")
 
     # 4. Search for a value
     def search(self, key):
         temp = self.head
-
         while temp is not None:
             if temp.data == key:
                 return True
@@ -63,16 +56,12 @@ class LinkedList:
         if self.head is None:
             print("List is empty")
             return
-
         if self.head.next is None:
             self.head = None
             return
-
         temp = self.head
-
         while temp.next.next is not None:
             temp = temp.next
-
         temp.next = None
 
     # 7. Insert at a specific position (1-based)
@@ -80,17 +69,13 @@ class LinkedList:
         if pos < 1:
             print("Invalid position")
             return
-
         new_node = Node(data)
-
         if pos == 1:
             new_node.next = self.head
             self.head = new_node
             return
-
         temp = self.head
         current_pos = 1
-
         while temp is not None and current_pos < pos - 1:
             temp = temp.next
             current_pos += 1

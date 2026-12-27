@@ -24,3 +24,8 @@ def merge_sort(numbers):
     left=merge_sort(left)
     right=merge_sort(right)
     return merge(left,right)
+
+arr=[40,10,30,20]
+numbers=merge_sort(arr)
+
+print(numbers)
